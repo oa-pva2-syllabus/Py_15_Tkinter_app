@@ -62,3 +62,9 @@ equal = Button(gui, text=' = ', fg='black', bg='red',
              command=equalpress, height=1, width=7)
 equal.grid(row=6, column=3)
 ```
+
+## Licence
+
+© Adam Fišer. Zadání cvičení je dostupné pod licencí [CC BY-NC-SA 4.0](LICENSE): uveďte autora a odkaz na zdroj, neužívejte komerčně, odvozená díla šiřte pod stejnou licencí.
+
+Startovací kód a testy jsou pod licencí [MIT](LICENSE-CODE). Vlastní řešení zůstává dílem svého autora.
